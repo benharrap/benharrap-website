@@ -3,6 +3,7 @@ title: "Recap: Australian Data Science Network 2026 Conference"
 author: "Ben Harrap"
 date: 2026-11-28
 toc: true
+image: registration.jpg
 categories:
   - community
   - conference
