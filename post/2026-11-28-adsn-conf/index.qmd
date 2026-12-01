@@ -1,0 +1,80 @@
+---
+title: "Recap: Australian Data Science Network 2026 Conference"
+author: "Ben Harrap"
+date: 2026-11-28
+toc: true
+categories:
+  - community
+  - conference
+  - academia
+  - research
+---
+
+As the person leading the organisation this year's ADSN conference, I was quite anxious in the lead up to it. 
+
+This might have been evident in my mildly awkward introduction in which I largely forgot to introduce myself. Wally Bell, Ngunawal Traditional Custodian, then conducted a rite of passage to keep us safe on his people's Country, and the conference could officially get underway. No going back now! I just had to hope our months of planning were going to pay off.
+
+Fortunately it did, and my anxiety turned to joy with the conference officially open. And what a joyous time it was! Hopefully this recap gives a little insight into my experience as the conference organiser and an attendee.
+
+![](registration.jpg)
+
+## People power
+
+Events like this are only possible thanks to the people who pitch in to make them happen. So in no particular order, I want to thank:
+
+- The [organising committee](https://adsnconf2026.netlify.app/organisers), for reviewing abstracts, putting the program together, and helping create such wonderful event.
+- Staff from the SSA and ABS, who took on logistics of the conference. Handling registrations, correspondence, website updates, invoicing, bookings, security. These area all crucial to the success of a conference and yet when everything goes well you don't notice their work. 
+- Everyone who submitted an abstract. Without presenters, there'd be nothing for people to come and see!
+- Everyone who bought a ticket, as a conference is nothing without people attending — and what a great group of people attended!
+
+I hope it's clear that I'm grateful for every person who was involved in the conference.
+
+## Data science at the ABS
+
+The pre-conference workshop — Modern Data Linkage Methods and Implementation Using Splink — began as a somewhat self-interested query. I use data linking methods in my own work, but wanted to learn best practices from the experts. Who better to learn from then, than the people who produce the Person Level Integrated Data Asset, Australia's most significant linkage project?
+
+Aymon, Daniel, and Nick taught me what I was hoping for, but what I hadn't expected to learn was the extent to which open-source tooling is part of ABS operations. And they don't just use open-source tooling, they're actively contributing — making several notable contributions to Splink, including exploding variables and coining the term 'splinkage'. 
+
+It didn't stop there though! Staff from other departments presented work in areas such as classifiers for occupation free-text and translating between standards for occupation classification, and the performance of LLMs as chatbots for an organisation where accuracy matters. On the latter, it seems there's a bit more work to be done. LLMs still love to make stuff up. 
+
+## Diversity matters
+
+It might seem like an odd choice for me to organise this year's ADSN conference, having never previously been to one, but it was important to me, and the SSA, that it went ahead. At the start of my planning, I reviewed feedback from participants of the last conference and chatted to previous organisers. A theme that strongly came through was the diversity in who attended. Their disciplines, their training, their places of work. ADSN conferences seemed to be a melting pot of opportunity to learn from people with completely unexpected backgrounds, whose work had relevance far beyond their own context.
+
+I'm glad to say we succeeded in this area. Look at [the schedule](https://adsnconf2026.netlify.app/schedule) yourself! Airspace risk modelling, developing virtual research environment infrastructure, DevOps at an Aboriginal legal service, museum data science, fault detection in printhead manufacturing. And it wasn't just the topics that were diverse, we had people from private industry, public institutions, academia, community sector, and collaborations between all the aforementioned.
+
+As a statistician, I always enjoy attending the Australian Statistical Conference and connecting to my community of statisticians. My work goes beyond statistics however, to areas like data engineering and data governance. And while there's certainly overlap in the people who attend ASC and ADSN (for example, me!), I got to have conversations about data infrastructure and pipelines, with people that wouldn't have attended an ASC, and I loved that.
+
+![](whiteboard.jpg)
+
+## Venue
+
+Were I wearing a hat, I'd take it off to the ABS. They let us host the conference in their offices at ABS House and I'm so glad they did. It's such a fantastic space — comfortable, spacious, light-filled, with all the amenities needed for the conference. 
+
+The other venue was the Belco Arts Centre, which I should also thank the ABS for as one of their staff recommended it. Maybe I'm getting old, but when I socialise and chat to people, I want to be able to hear what they're saying and I don't want to be packed in like a sardine. I hadn't realised that I also like to look at art while I'm doing this! It was a great night and highly recommend booking this kind of space for your next social function!
+
+![](social-1.jpg)
+
+## Speakers
+
+I've been surprised by many things in organising this conference, but the most surprising is who will say yes to you. Not only did The Australian Statistician Dr David Gruen AO provide our opening address, but The Australian Statistician's boss, Federal Member of Parliament Andrew Leigh, gave a keynote on the role data has in policymaking.
+
+![](andrew-keynote.jpg)
+
+In the lead up to the conference, Andrew had explained he wasn't going to talk for too long. I was initially unsure about this (it's a keynote after all), but I'm glad I trusted him on this as we had no trouble filling the full hour-long session with questions from the audience. The theme of the conference was decision making, so it was a great opportunity for attendees to ask questions of one of Australia's decision-makers.
+
+I greatly appreciated Andrew making time to come speak to us — it was a parliamentary sitting week and he'd come straight from passing legislation. Before he left, I made sure he contributed some data to our whiteboard polls. As a Stata user, not only does he appreciate the importance of data in decision making, but the work that goes into cleaning data too!
+
+![](andrew.jpg)
+
+We also heard from Dr Emi Tanaka, who spoke to the risks and opportunities of LLMs in research and consequences for humans. Emi's talk stimulated a lot of conversation — so much so, that for the panel discussion that followed I threw the planned topic in the bin, instead opting to keep the questions and discussion going with our panellists. I'm glad I did (and thanks to the panellists for adapting on the fly), as it was one of the most engaging sessions. One attendee (jokingly!) complained to me that the hour-long session wasn't long enough.
+
+## Feedback
+
+So far I've listed my personal highlights, but I got feedback from quite a few other attendees too. Everybody seemed to enjoy the size and format of the conference. We had 95 attendees and a single stream, which meant we were all hearing the same talks, giving everyone a common conversation to engage in.
+
+As I highlighted myself, the fact that there was a commonality of experience despite the diversity amongst attendees was another thing people mentioned. There was an enthusiasm to stay connected and build up a community of practice, which I'm hoping to continue working on over the next couple of years.
+
+Safe to say, this was one of my favourite conferences, and I'm looking forward to coming to Melbourne for the conference next year!
+
+![](end.jpg)

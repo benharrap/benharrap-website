@@ -1,0 +1,14 @@
+---
+title: "Out of office poetry: Haiku 1"
+author: "Ben Harrap"
+date: 2026-11-29
+toc: true
+categories:
+  - poetry
+---
+
+Emails come in
+
+Too many, number goes up
+
+No more, please, no more
