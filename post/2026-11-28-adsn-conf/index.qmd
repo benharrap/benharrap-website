@@ -69,6 +69,8 @@ I greatly appreciated Andrew making time to come speak to us — it was a parlia
 
 We also heard from Dr Emi Tanaka, who spoke to the risks and opportunities of LLMs in research and consequences for humans. Emi's talk stimulated a lot of conversation — so much so, that for the panel discussion that followed I threw the planned topic in the bin, instead opting to keep the questions and discussion going with our panellists. I'm glad I did (and thanks to the panellists for adapting on the fly), as it was one of the most engaging sessions. One attendee (jokingly!) complained to me that the hour-long session wasn't long enough.
 
+![](emi.png)
+
 ## Feedback
 
 So far I've listed my personal highlights, but I got feedback from quite a few other attendees too. Everybody seemed to enjoy the size and format of the conference. We had 95 attendees and a single stream, which meant we were all hearing the same talks, giving everyone a common conversation to engage in.
